@@ -12,7 +12,7 @@ Desarrollado con **Next.js** y **Firebase**, este sistema permite a los asesores
 
 - 👤 **Gestión masiva de clientes:** Administra más de 6,000 clientes en tiempo real con acceso instantáneo a sus datos.
 - 📊 **KPIs y estado de clientes:** Recopila y visualiza indicadores clave de desempeño y el estado actualizado de cada cliente.
-- 🔍 **Buscador inteligente y filtros avanzados:** Encuentra clientes rápidamente y segmenta la información con filtros dinámicos.
+- 🔍 **Buscador inteligente y filtros avanzados:** Enpidamecuentra clientes ránte y segmenta la información con filtros dinámicos.
 - 📝 **Generación automática de reportes PDF:** Crea reportes personalizados en PDF con un solo clic.
 - 📦 **Inventario conectado vía API Go:** Mapea y sincroniza el inventario en tiempo real gracias a la integración con una API desarrollada en Go.
 - 🔒 **Autenticación segura:** Acceso protegido y gestión de usuarios mediante **Firebase Auth**.
